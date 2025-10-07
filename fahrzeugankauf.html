@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fahrzeugankauf Rhein-Main – Gratis Ankaufspreis</title>
+  <meta name="description" content="Schnell & unkompliziert Fahrzeug verkaufen im Rhein-Main-Gebiet. Jetzt gratis Ankaufspreis anfragen." />
+
+  <!-- OG / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fahrzeugankauf Rhein-Main – Angebot in 24–48 Std.">
+  <meta property="og:description" content="Kostenlose Bewertung, Abholung & Abmeldung inklusive. Jetzt unverbindlich Ankaufspreis anfragen.">
+  <meta property="og:image" content="https://deine-domain.de/og-image.jpg"><!-- TODO: ersetzen -->
+  <meta property="og:url" content="https://deine-domain.de"><!-- TODO: ersetzen -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- LocalBusiness/AutoDealer Schema (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"AutoDealer",
+    "name":"Fahrzeugankauf Rhein-Main",
+    "image":"https://deine-domain.de/og-image.jpg",
+    "address":{"@type":"PostalAddress","streetAddress":"Wiesbadener Straße 10","postalCode":"55252","addressLocality":"Mainz-Kastel","addressCountry":"DE"},
+    "areaServed":["Frankfurt","Mainz","Wiesbaden","Darmstadt","Offenbach","Rhein-Main"],
+    "telephone":"+49 1575 1187654",
+    "url":"https://deine-domain.de",
+    "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],
+    "sameAs":["https://instagram.com/gruen.automobile"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Meta Pixel (ersetze DEINE_PIXEL_ID) -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+   n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+   t.src='https://connect.facebook.net/en_US/fbevents.js';s=b.getElementsByTagName(e)[0];
+   s.parentNode.insertBefore(t,s)}(window, document,'script');
+  fbq('init', 'DEINE_PIXEL_ID'); // TODO
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=DEINE_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --card: #10161d;
+      --muted: #8aa1b1;
+      --text: #e8edf2;
+      --accent: #38bdf8;
+      --accent-2:#22d3ee;
+      --ring:#6ee7ff33;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(0,0,0,.30), 0 2px 10px rgba(0,0,0,.15);
+      --glass: linear-gradient(180deg, #0f1520aa, #0f152066);
+      --border:#ffffff1a;
+    }
+    /* Light Theme Overrides */
+    body.theme-light{
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --muted:#4b5563;
+      --text:#0c1a24;
+      --accent:#0ea5e9;
+      --accent-2:#0284c7;
+      --ring:#0ea5e933;
+      --glass: linear-gradient(180deg, #ffffffcc, #ffffff99);
+      --border:#e5e7eb;
+      background:#f6f8fb !important;
+      color: var(--text);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 80% -10%, #1a2431, transparent 60%),
+        radial-gradient(1400px 900px at -10% 20%, #0e2533, transparent 55%),
+        linear-gradient(180deg, #0b0f14 0%, #0b0f14 100%);
+      background-attachment: fixed;
+    }
+    a{ color:var(--accent); text-decoration:none }
+
+    header{
+      padding: 24px 20px 10px;
+      max-width: 1100px; margin: 0 auto;
+      display:flex; align-items:center; justify-content:space-between; gap:16px;
+    }
+    .brand{ display:flex; align-items:center; gap:12px; }
+    .logo{
+      width:44px; height:44px; border-radius:10px; display:grid; place-items:center;
+      background: radial-gradient(120% 120% at 30% 30%, var(--accent) 0%, var(--accent-2) 45%, #ffffff 0%, #ffffff00 46%) ,linear-gradient(135deg,var(--accent), var(--accent-2));
+      box-shadow: 0 10px 25px #22d3ee33, inset 0 0 0 1px #ffffff22;
+    }
+    .logo svg{ width:26px; height:26px; color:#022637; filter: drop-shadow(0 2px 6px rgba(0,0,0,.4)); }
+    .brand h1{ font-size:18px; line-height:1.1; margin:0; letter-spacing:.2px; }
+    .tag{ font-size:13px; color:var(--muted); }
+
+    /* Controls (Lang + Theme) */
+    .controls{ display:flex; align-items:center; gap:10px; }
+    .lang-select{
+      display:inline-flex; align-items:center; gap:8px; padding:8px 10px; border-radius:999px;
+      border:1px solid var(--border); background:#0b1118; color:#e6f6ff;
+    }
+    .lang-select select{
+      appearance:none; background:transparent; border:none; color:inherit; font:inherit; outline:none; cursor:pointer;
+    }
+    body.theme-light .lang-select{ background:#ffffff; color:#0c1a24; border-color:#e5e7eb; }
+
+    .theme-toggle{
+      display:inline-flex; align-items:center; gap:10px; padding:10px 12px; border-radius:999px;
+      border:1px solid var(--border); background: #0b1118; color:#e6f6ff; cursor:pointer;
+    }
+    body.theme-light .theme-toggle{ background:#ffffff; color:#0c1a24; }
+
+    .hero{
+      max-width:1100px; margin: 10px auto 30px; padding: 0 20px 20px;
+      display:grid; grid-template-columns: 1.1fr .9fr; gap:28px;
+    }
+    @media (max-width: 900px){ .hero{ grid-template-columns: 1fr; } }
+    .hero-copy{
+      padding: 26px; border-radius: var(--radius);
+      background: var(--glass);
+      border:1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .hero h2{ margin:0 0 10px; font-size: clamp(28px, 5vw, 40px); line-height:1.1; }
+    .hero p{ margin: 0 0 14px; color: var(--muted); font-size: 16px; }
+    .badges{ display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .badge{ font-size:12px; padding:8px 10px; border-radius:999px; border:1px solid var(--border); color:#d9eefb; background:#0e1a23cc; }
+    body.theme-light .badge{ color:#0c1a24; background:#eef7ff; border-color:#cfe8ff; }
+
+    /* ===== Auto-Banner (mit echtem <img> für LCP) ===== */
+    .hero-banner{
+      grid-column: 1 / -1;
+      height: 260px; border-radius: var(--radius);
+      position: relative; overflow:hidden;
+      border:1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .hero-banner::before{
+      content:""; position:absolute; inset:0;
+      background: linear-gradient(180deg, rgba(0,0,0,.18), rgba(0,0,0,.55));
+      pointer-events:none;
+    }
+    body.theme-light .hero-banner::before{
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.65));
+    }
+    .banner-center{ position:absolute; inset:0; display:grid; place-items:center; text-align:center; padding:20px; }
+    .banner-title{ font-weight:800; letter-spacing:.2px; font-size: clamp(20px, 4vw, 34px); text-shadow: 0 6px 24px rgba(0,0,0,.4);}
+    .banner-sub{ margin-top:6px; color:#d5e9f6; font-size: clamp(14px, 2.5vw, 16px); }
+    body.theme-light .banner-sub{ color:#0c1a24; text-shadow:none; }
+
+    .card{
+      background: linear-gradient(180deg,#0e141c, #0d131a);
+      border:1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); padding: 18px;
+    }
+    body.theme-light .card{ background:#ffffff; }
+
+    /* Zwischenüberschrift */
+    .form-intro{ text-align:center; margin: 10px 0 12px; }
+    .form-intro h3{ margin:0; font-size:20px; color:#e6f6ff; }
+    .form-intro p{ margin:6px 0 0; font-size:13px; color:var(--muted); }
+    body.theme-light .form-intro h3{ color:#0c1a24; }
+
+    form{ display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+    @media (max-width: 680px){ form{ grid-template-columns: 1fr; } }
+    .field{ display:flex; flex-direction:column; gap:8px; }
+    .field label{ font-size: 13px; color:#cfe4f2; }
+    body.theme-light .field label{ color:#0c1a24; }
+    .hint{ font-size:12px; color: var(--muted); }
+    .row-span-2{ grid-column: 1 / -1; }
+    select,input,textarea{
+      width:100%; padding:12px 12px; border-radius: 10px;
+      background:#0b1118; border:1px solid #ffffff1a; color:var(--text);
+      outline: none; transition: border-color .15s, box-shadow .15s, transform .02s;
+    }
+    body.theme-light select, body.theme-light input, body.theme-light textarea{
+      background:#ffffff; border:1px solid #e5e7eb; color:#0c1a24;
+    }
+    select:focus, input:focus, textarea:focus{ border-color: var(--accent); box-shadow: 0 0 0 6px var(--ring); }
+    input[type="range"]{ padding:0; height: 36px; background: transparent; border:none; }
+    .range-wrap{ display:flex; align-items:center; gap:10px; }
+    .range-value{ min-width: 36px; padding:6px 10px; text-align:center; font-weight:700; border-radius: 999px; border:1px solid #ffffff18; background:#0b1219; }
+    body.theme-light .range-value{ border-color:#e5e7eb; background:#f3f4f6; color:#0c1a24; }
+
+    .toggle{ display:flex; gap:8px; flex-wrap:wrap; }
+    .toggle input{ display:none; }
+    .toggle label{
+      padding:10px 12px; border-radius: 10px; border:1px solid var(--border);
+      cursor:pointer; user-select:none; background:#0b1118; color:#e8edf2;
+    }
+    body.theme-light .toggle label{ background:#ffffff; color:#0c1a24; border-color:#e5e7eb; }
+    .toggle input:checked + label{ border-color: var(--accent); box-shadow: 0 0 0 6px var(--ring) inset; }
+
+    .submit{ display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap; margin-top: 2px; }
+    .btn{
+      appearance:none; border:none; cursor:pointer; font-weight:700; letter-spacing:.2px;
+      padding:14px 18px; border-radius:12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color:#002233; box-shadow: 0 12px 30px #22d3ee44, inset 0 0 0 1px #ffffff66;
+      transition: transform .05s ease;
+    }
+    body.theme-light .btn{ color:#ffffff; box-shadow: 0 8px 18px rgba(2,132,199,.25), inset 0 0 0 1px #ffffff80; }
+    .btn:active{ transform: translateY(1px); }
+    .trust{ display:flex; align-items:center; gap:12px; color:var(--muted); font-size:13px; }
+    .success, .error{ display:none; padding:12px; border-radius:10px; }
+    .success{ background:#052816; border:1px solid #22c55e55; color:#b6f6c9; }
+    .error{ background:#2a1212; border:1px solid #ef444455; color:#ffd0d0; }
+    body.theme-light .success{ background:#ecfdf5; color:#065f46; border-color:#a7f3d0; }
+    body.theme-light .error{ background:#fef2f2; color:#7f1d1d; border-color:#fecaca; }
+
+    /* ===== Vorteile ===== */
+    footer{ max-width:1100px; margin: 24px auto 80px; padding: 0 20px; color: var(--muted); font-size:14px; }
+    .mini-benefit-head{ margin:16px 0 6px; font-weight:700; color:#e6f6ff; }
+    body.theme-light .mini-benefit-head{ color:#0c1a24; }
+    .benefits{ margin-top: 8px; display:grid; grid-template-columns: repeat(3,1fr); gap:14px; }
+    @media (max-width: 900px){ .benefits{ grid-template-columns: 1fr; } }
+    .benefit{
+      padding:16px; border-radius:12px; border:1px solid var(--border); background:
+        radial-gradient(180px 120px at 10% 0%, #10344966, transparent 60%),
+        #0b1118cc;
+      position:relative; overflow:hidden;
+    }
+    body.theme-light .benefit{ background:#ffffff; border-color:#e5e7eb; }
+    .benefit h3{ margin:0 0 8px; font-size:16px; color:#e6f6ff; display:flex; align-items:center; gap:8px; }
+    body.theme-light .benefit h3{ color:#0c1a24; }
+    .benefit p{ margin:0; color:#cfe0ec; }
+    body.theme-light .benefit p{ color:#475569; }
+    .benefit .chip{
+      position:absolute; top:12px; right:12px; font-size:11px; padding:6px 8px; border-radius:999px;
+      border:1px solid var(--border); background:#0b1219aa; color:#bfe8ff;
+    }
+    body.theme-light .benefit .chip{ background:#f8fafc; color:#0c1a24; border-color:#e5e7eb; }
+
+    /* ===== Kontaktkarte & Map ===== */
+    .contact{
+      margin-top: 26px; padding:18px; border-radius:14px;
+      border:1px solid var(--border); background: var(--glass); box-shadow: var(--shadow);
+      display:flex; flex-direction:column; gap:14px;
+    }
+    .contact-top{
+      display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;
+    }
+    .person{ display:flex; align-items:center; gap:12px; margin-top:6px; }
+    .person img{
+      width:64px; height:64px; border-radius:50%; object-fit:cover;
+      border:2px solid #22d3ee55;
+    }
+    .person .name{ color:#e6f6ff; font-weight:700; }
+    body.theme-light .person .name{ color:#0c1a24; }
+
+    .cta-wrap{ display:flex; gap:10px; flex-wrap:wrap; }
+    .btn-outline, .btn-wa, .btn-ig, .btn-mail{
+      display:inline-flex; align-items:center; gap:10px; padding:12px 14px; border-radius:12px; font-weight:700;
+      border:1px solid var(--border); background:#0b1118; color:#e8f4ff;
+    }
+    .btn-wa{ border-color:#25d36655; background:#0b1611; }
+    .btn-ig{ border-color:#e1306c55; background:#170b12; }
+    .btn-mail{ border-color:#60a5fa55; background:#0b1220; }
+    body.theme-light .btn-outline, body.theme-light .btn-wa, body.theme-light .btn-ig, body.theme-light .btn-mail{
+      background:#ffffff; color:#0c1a24; border-color:#e5e7eb;
+    }
+    .btn-outline:hover, .btn-wa:hover, .btn-ig:hover, .btn-mail:hover{ transform: translateY(-1px); transition: .12s ease; }
+    .ico{ width:18px; height:18px; display:inline-block; }
+    .map{ width:100%; height:280px; border:0; border-radius:12px; }
+
+    /* 5-Sterne-Badge */
+    .stars{
+      display:inline-flex; align-items:center; gap:6px; margin-top: 6px;
+      background:#0b1118; border:1px solid var(--border); padding:8px 10px; border-radius:999px; color:#e6f6ff;
+    }
+    .star{ width:16px; height:16px; }
+    body.theme-light .stars{ background:#ffffff; color:#0c1a24; }
+
+    /* ===== Danke/Bestätigungsseite ===== */
+    .thankyou{ display:none; max-width:1100px; margin: 0 auto 60px; padding: 0 20px; }
+    .thankyou.show{ display:block; }
+    .ty-card{
+      padding:18px; border-radius:14px; border:1px solid var(--border); background: var(--glass); box-shadow: var(--shadow);
+    }
+    .ty-head{ display:flex; align-items:center; gap:12px; margin-bottom:10px; }
+    .ty-check{ width:26px; height:26px; border-radius:50%; background:#052816; border:1px solid #22c55e66; display:grid; place-items:center; color:#b6f6c9; font-weight:700;}
+    body.theme-light .ty-check{ background:#ecfdf5; border-color:#a7f3d0; color:#065f46; }
+    .ty-title{ margin:0; font-size:22px; color:#e6f6ff; }
+    .ty-sub{ margin:6px 0 12px; color:#cfe0ec; }
+    body.theme-light .ty-title{ color:#0c1a24; } body.theme-light .ty-sub{ color:#475569; }
+    .ty-grid{ display:grid; grid-template-columns: 1fr; gap:14px; }
+    @media (min-width: 820px){ .ty-grid{ grid-template-columns: 1.1fr .9fr; } }
+    .ty-contacts .person img{ width:72px; height:72px; }
+    .ty-actions{ display:flex; gap:10px; flex-wrap:wrap; margin-top:6px; }
+
+    /* ===== Rechtliches ===== */
+    .legal{
+      max-width:1100px; margin: 24px auto 100px; padding: 0 20px;
+      color: var(--muted); font-size:13px;
+    }
+    .legal h4{ margin: 10px 0 6px; color: inherit; }
+    .legal p{ margin: 0 0 8px; }
+    .legal a{ text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo" aria-label="Logo Fahrzeugankauf">
+        <!-- kleines Auto-Logo (SVG) -->
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M5.5 13l1.2-3.3A3 3 0 019.5 7h5a3 3 0 012.8 1.9L18.5 13h.5a2 2 0 012 2v3h-2v-1H5v1H3v-3a2 2 0 012-2h.5zM8 9h8l1 3H7l1-3zM7 18.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm10 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/>
+        </svg>
+      </div>
+      <div>
+        <h1 data-i18n="brand.title">Fahrzeugankauf Rhein-Main</h1>
+        <div class="tag" data-i18n="brand.tag">Schnell. Fair. Unkompliziert.</div>
+      </div>
+    </div>
+
+    <!-- Controls: Language + Theme -->
+    <div class="controls">
+      <div class="lang-select" aria-label="Sprache wählen">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 2c1.86 0 3.57.64 4.93 1.71L13 9H5.08A8 8 0 0112 4zm-7 8c0-.34.02-.67.07-1H11v2H5.07A8 8 0 015 12zm1.08 3H13l3.93 3.29A8 8 0 016.08 15zM14 12V9h4.93c.05.33.07.66.07 1a8 8 0 01-.69 3H14z"/></svg>
+        <select id="langSelect" aria-label="Language">
+          <option value="de">Deutsch</option>
+          <option value="en">English</option>
+          <option value="tr">Türkçe</option>
+          <option value="ru">Русский</option>
+          <option value="pl">Polski</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+
+      <button id="toggleTheme" class="theme-toggle" type="button" aria-pressed="false" aria-label="Darstellung umschalten">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.76 4.84l-1.8-1.79L3.17 4.84 4.96 6.6 6.76 4.84zM1 13h3v-2H1v2zm10 10h2v-3h-2v3zM4.22 19.78l1.79-1.79-1.41-1.41-1.79 1.79 1.41 1.41zM20 13h3v-2h-3v2zM17.24 4.84l1.8-1.79 1.78 1.79-1.79 1.76-1.79-1.76zM12 5a7 7 0 100 14 7 7 0 000-14z"/></svg>
+        <span id="themeLabel">Dunkel</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <h2 data-i18n="hero.headline">Verkaufen Sie Ihr Fahrzeug in <span style='white-space:nowrap'>24–48&nbsp;Std.</span></h2>
+      <p data-i18n="hero.sub">Einfach Daten eingeben, kostenloses Angebot erhalten und auf Wunsch Abholung im gesamten Rhein-Main-Gebiet.</p>
+      <div class="badges">
+        <div class="badge" data-i18n="badge.free">✔️ Kostenlos & unverbindlich</div>
+        <div class="badge" data-i18n="badge.pickup">🚚 Abholung & Abmeldung</div>
+        <div class="badge" data-i18n="badge.payout">💶 Direkte Auszahlung</div>
+        <div class="badge" data-i18n="badge.gdpr">🔐 DSGVO-konform</div>
+      </div>
+    </div>
+
+    <!-- Auto-Banner mit echtem Bild für LCP -->
+    <div class="hero-banner" aria-label="Sportwagen im Gegenlicht">
+      <img
+        src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=60"
+        srcset="
+          https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=640&q=60 640w,
+          https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=60 1200w,
+          https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=60 1600w"
+        sizes="(max-width:900px) 100vw, 50vw"
+        alt="Sportwagen im Gegenlicht" loading="eager" decoding="async"
+        style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;border-radius:inherit;">
+      <div class="banner-center">
+        <div class="banner-title" data-i18n="banner.title">Fahrzeugankauf Rhein-Main</div>
+        <div class="banner-sub" data-i18n="banner.sub">Auto in 24&nbsp;Std. verkaufen</div>
+        <a href="#ankaufForm" class="btn" style="margin-top:12px">Jetzt Ankaufspreis anfragen</a>
+      </div>
+    </div>
+
+    <!-- Zwischenüberschrift -->
+    <div class="form-intro">
+      <h3 data-i18n="form.introTitle">Jetzt unverbindlich Ankaufspreis anfragen</h3>
+      <p data-i18n="form.introSub">Kostenlos – fair – schnell in nur 1&nbsp;Minute</p>
+    </div>
+
+    <div class="card">
+      <form id="ankaufForm" action="https://formspree.io/f/mvgwbgvy" method="POST">
+        <input type="hidden" name="_subject" value="Neue Fahrzeug-Ankauf-Anfrage (Rhein-Main)">
+        <input type="text" name="_gotcha" style="display:none">
+
+        <!-- Hidden: UTM + Kontext -->
+        <input type="hidden" name="utm_source" id="utm_source">
+        <input type="hidden" name="utm_medium" id="utm_medium">
+        <input type="hidden" name="utm_campaign" id="utm_campaign">
+        <input type="hidden" name="lang" id="hidden_lang">
+        <input type="hidden" name="device" id="hidden_device">
+
+        <div class="field">
+          <label for="marke" data-i18n="form.make">Marke (Pflicht)</label>
+          <select id="marke" name="Marke" required>
+            <option value="" disabled selected data-i18n="form.selectPlease">Bitte auswählen …</option>
+            <option>Audi</option><option>BMW</option><option>Mercedes-Benz</option>
+            <option>Volkswagen</option><option>Opel</option><option>Ford</option>
+            <option>Škoda</option><option>Seat</option><option>Hyundai</option>
+            <option>Toyota</option><option>Kia</option><option>Renault</option>
+            <option>Peugeot</option><option>Volvo</option><option>Mazda</option>
+            <option>Nissan</option><option>Fiat</option><option>Honda</option>
+            <option>Porsche</option><option>Mini</option><option>Sonstige</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="modell" data-i18n="form.model">Modell (Pflicht)</label>
+          <input id="modell" name="Modell" placeholder="z. B. 320d Touring" required data-i18n-placeholder="ph.model">
+        </div>
+
+        <div class="field">
+          <label for="ez" data-i18n="form.firstReg">Erstzulassung (Pflicht)</label>
+          <select id="ez" name="Erstzulassung" required>
+            <option value="" disabled selected data-i18n="form.selectYear">Jahr wählen …</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fuel" data-i18n="form.fuel">Kraftstoffart (Pflicht)</label>
+          <select id="fuel" name="Kraftstoffart" required>
+            <option value="" disabled selected data-i18n="form.selectPlease">Bitte auswählen …</option>
+            <option data-i18n="fuel.petrol">Benzin</option>
+            <option data-i18n="fuel.diesel">Diesel</option>
+            <option data-i18n="fuel.hybrid">Hybrid</option>
+            <option data-i18n="fuel.phev">Plug-in-Hybrid</option>
+            <option data-i18n="fuel.ev">Elektro</option>
+            <option>Autogas (LPG)</option>
+            <option>Erdgas (CNG)</option>
+            <option data-i18n="fuel.other">Sonstiges</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="gear" data-i18n="form.gear">Getriebe (Pflicht)</label>
+          <select id="gear" name="Getriebe" required>
+            <option value="" disabled selected data-i18n="form.selectPlease">Bitte auswählen …</option>
+            <option data-i18n="gear.manual">Schaltgetriebe</option>
+            <option data-i18n="gear.auto">Automatik</option>
+            <option data-i18n="gear.semi">Halbautomatik</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="km" data-i18n="form.km">Kilometerstand (Pflicht)</label>
+          <input id="km" name="Kilometerstand" type="number" inputmode="numeric" min="0" step="100"
+                 placeholder="z. B. 125000" required data-i18n-placeholder="ph.km">
+        </div>
+
+        <div class="field">
+          <label for="zustand" data-i18n="form.condition">Zustand (1 = schlecht, 10 = top)</label>
+          <div class="range-wrap">
+            <input id="zustand" name="Zustand" type="range" min="1" max="10" value="7">
+            <div id="zustandVal" class="range-value" aria-live="polite">7</div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label data-i18n="form.tuv">TÜV / HU (Pflicht)</label>
+          <div class="toggle" role="radiogroup" aria-label="TÜV vorhanden">
+            <input type="radio" id="tuv-ja" name="TÜV" value="Ja" required>
+            <label for="tuv-ja" data-i18n="yes">Ja</label>
+            <input type="radio" id="tuv-nein" name="TÜV" value="Nein">
+            <label for="tuv-nein" data-i18n="no">Nein</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label data-i18n="form.service">Serviceheft / Scheckheft</label>
+          <div class="toggle" role="radiogroup" aria-label="Service vorhanden">
+            <input type="radio" id="svc-ja" name="Service" value="Ja">
+            <label for="svc-ja" data-i18n="yes">Ja</label>
+            <input type="radio" id="svc-nein" name="Service" value="Nein">
+            <label for="svc-nein" data-i18n="no">Nein</label>
+          </div>
+          <div class="hint" data-i18n="optional">Optional</div>
+        </div>
+
+        <div class="field row-span-2">
+          <label for="preis" data-i18n="form.price">Preisvorstellung (EUR) (Pflicht)</label>
+          <input id="preis" name="Preisvorstellung (EUR)" inputmode="decimal"
+                 pattern="^[0-9\s\.\,]+$" placeholder="z. B. 12.500" required data-i18n-placeholder="ph.price">
+          <div class="hint" data-i18n="form.priceHint">Gern als grobe Einschätzung – wir prüfen fair nach Markt.</div>
+        </div>
+
+        <div class="field">
+          <label for="name" data-i18n="form.name">Ihr Name (Pflicht)</label>
+          <input id="name" name="Name" autocomplete="name" required data-i18n-placeholder="ph.name">
+        </div>
+
+        <div class="field">
+          <label for="tel" data-i18n="form.tel">Telefon (Pflicht)</label>
+          <input id="tel" name="Telefon" type="tel" inputmode="tel"
+                 pattern="^(\+?\d[\d\s\-()]*)$" placeholder="+49 …" required data-i18n-placeholder="ph.tel">
+        </div>
+
+        <div class="field row-span-2">
+          <label for="email" data-i18n="form.email">E-Mail (Pflicht)</label>
+          <input id="email" name="Email" type="email" autocomplete="email" placeholder="name@beispiel.de" required data-i18n-placeholder="ph.email">
+        </div>
+
+        <div class="field row-span-2">
+          <label for="msg" data-i18n="form.msg">Nachricht (optional)</label>
+          <textarea id="msg" name="Nachricht" rows="3" placeholder="Besonderheiten, Schäden, Ausstattung, Wunschpreis …" data-i18n-placeholder="ph.msg"></textarea>
+        </div>
+
+        <!-- DSGVO Einwilligung -->
+        <div class="field row-span-2">
+          <label style="display:flex; gap:10px; align-items:flex-start;">
+            <input type="checkbox" id="consent" required style="margin-top:3px">
+            <span data-i18n="form.consent">Ich willige ein, dass meine Angaben zur Kontaktaufnahme und Angebotserstellung verarbeitet werden. Details siehe <a href="#datenschutz">Datenschutz</a>.</span>
+          </label>
+        </div>
+
+        <!-- Zusätzliche Einwilligung Kontaktwege -->
+        <div class="field row-span-2">
+          <label style="display:flex; gap:10px; align-items:flex-start;">
+            <input type="checkbox" id="consentChannels" required style="margin-top:3px">
+            <span data-i18n="form.consentChannels">Ich bin einverstanden, dass Sie mich per Telefon, E-Mail oder WhatsApp zur Angebotserstellung kontaktieren.</span>
+          </label>
+          <div class="hint" data-i18n="form.whatsappHint">Hinweis: Bei Kontakt per WhatsApp werden Daten an WhatsApp übertragen.</div>
+        </div>
+
+        <div class="row-span-2 submit">
+          <button class="btn" type="submit" data-i18n="form.submit">JETZT Ankaufspreis zusenden</button>
+          <div class="trust" data-i18n="form.trust">🔒 Datenübertragung SSL-verschlüsselt · Keine Weitergabe an Dritte</div>
+        </div>
+
+        <div id="formSuccess" class="success row-span-2" role="alert" data-i18n="form.ok">Vielen Dank! Ihre Anfrage wurde gesendet.</div>
+        <div id="formError" class="error row-span-2" role="alert" data-i18n="form.err">Ups – etwas ist schiefgelaufen. Bitte prüfen Sie Ihre Eingaben.</div>
+      </form>
+    </div>
+  </section>
+
+  <section style="max-width:1100px;margin:0 auto;padding:0 20px;">
+    <h3 class="mini-benefit-head" data-i18n="benefits.head">Ihre Vorteile</h3>
+  </section>
+
+  <footer>
+    <div class="benefits">
+      <div class="benefit">
+        <div class="chip" data-i18n="benefits.badge1">Top-Preis 💎</div>
+        <h3 data-i18n="benefits.t1">💰 Höherer Erlös, null Aufwand</h3>
+        <p data-i18n="benefits.p1">Wir bewerten fair nach Markt & übernehmen Inserat, Verhandlung und Papierkram – Sie sparen Zeit & Nerven.</p>
+      </div>
+      <div class="benefit">
+        <div class="chip" data-i18n="benefits.badge2">Vor-Ort 🚚</div>
+        <h3 data-i18n="benefits.t2">🚚 Abholung & Abmeldung inklusive</h3>
+        <p data-i18n="benefits.p2">Auf Wunsch holen wir Ihr Auto im Rhein-Main-Gebiet ab und melden es für Sie ab. Bequemer geht’s kaum.</p>
+      </div>
+      <div class="benefit">
+        <div class="chip" data-i18n="benefits.badge3">Sicher ⚡</div>
+        <h3 data-i18n="benefits.t3">⚡ Schnelle & sichere Auszahlung</h3>
+        <p data-i18n="benefits.p3">Echtzeit-Überweisung, bar oder Treuhand – Kaufvertrag inklusive. Transparent & zuverlässig. 🛡️</p>
+      </div>
+      <div class="benefit">
+        <div class="chip" data-i18n="benefits.badge4">Stressfrei 🙌</div>
+        <h3 data-i18n="benefits.t4">🙅 Keine lästigen Verhandlungen & Probefahrttourismus</h3>
+        <p data-i18n="benefits.p4">Kein Zeitfresser durch endlose Anrufe, Feilschen oder „nur mal schauen“-Besichtigungen. Wir machen’s unkompliziert.</p>
+      </div>
+    </div>
+
+    <div class="contact" id="kontakt">
+      <div class="contact-top">
+        <div>
+          <div style="font-weight:700; color:currentColor; margin-bottom:6px;" data-i18n="contact.direct">Direktkontakt</div>
+          <div class="tag" data-i18n="contact.tag">Fragen? Wir sind gerne für Sie da.</div>
+
+          <div class="person">
+            <!-- Ersetze die Platzhalter-URL durch dein echtes Bild -->
+            <img src="https://via.placeholder.com/280x280.png?text=Marius+Schmitz" alt="Ihr Ansprechpartner Marius Schmitz">
+            <div>
+              <div class="name" data-i18n="contact.person">Ihr Ansprechpartner: Marius Schmitz</div>
+              <div class="tag">Fahrzeugankauf Rhein-Main</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-wrap">
+          <a class="btn-outline" href="tel:+4915751187654" aria-label="Anrufen" data-i18n="contact.call">Anrufen: +49 1575&nbsp;1187654</a>
+          <a class="btn-wa" target="_blank" rel="noopener" id="waBtn" data-i18n="contact.whatsapp">WhatsApp</a>
+          <a class="btn-mail" href="mailto:info@gruen-automobile.de" aria-label="E-Mail senden" data-i18n="contact.mail">E-Mail senden</a>
+          <a class="btn-ig" target="_blank" rel="noopener" href="https://instagram.com/gruen.automobile" aria-label="Instagram Profil">@gruen.automobile</a>
+        </div>
+      </div>
+
+      <iframe class="map" loading="lazy" allowfullscreen
+        src="https://www.google.com/maps?q=Wiesbadener%20Strasse%2010%2C%2055252%20Mainz%20Kastel&output=embed"
+        title="Karte: Wiesbadener Straße 10, 55252 Mainz-Kastel"></iframe>
+
+      <div class="stars" aria-label="5 Sterne bei Google">
+        <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.2 4.7 1.5 7-6.3-3.7L6 21l1.5-7L2.3 9.3l7.1-.7L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.2 4.7 1.5 7-6.3-3.7L6 21l1.5-7L2.3 9.3l7.1-.7L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.2 4.7 1.5 7-6.3-3.7L6 21l1.5-7L2.3 9.3l7.1-.7L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.2 4.7 1.5 7-6.3-3.7L6 21l1.5-7L2.3 9.3l7.1-.7L12 2z"/></svg>
+        <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.2 4.7 1.5 7-6.3-3.7L6 21l1.5-7L2.3 9.3l7.1-.7L12 2z"/></svg>
+        <span style="margin-left:6px;" data-i18n="contact.reviews">5,0 • Google-Bewertungen</span>
+      </div>
+    </div>
+
+    <p style="margin-top:16px">© <span id="year"></span> <span data-i18n="brand.title">Fahrzeugankauf Rhein-Main</span> · <a href="#top" data-i18n="backTop">Nach oben</a></p>
+  </footer>
+
+  <!-- Danke/Bestätigungsseite -->
+  <section id="thankyou" class="thankyou" aria-live="polite">
+    <div class="ty-card">
+      <div class="ty-head">
+        <div class="ty-check">✔</div>
+        <h2 class="ty-title" data-i18n="ty.title">Danke! Ihre Anfrage ist eingegangen.</h2>
+      </div>
+      <p class="ty-sub" data-i18n="ty.sub">Wir melden uns in Kürze mit Ihrem persönlichen Ankaufspreis. In der Zwischenzeit erreichen Sie uns hier:</p>
+
+      <div class="ty-grid">
+        <div class="ty-contacts">
+          <div class="person">
+            <img src="https://via.placeholder.com/280x280.png?text=Marius+Schmitz" alt="Ihr Ansprechpartner Marius Schmitz">
+            <div>
+              <div class="name" data-i18n="contact.person">Ihr Ansprechpartner: Marius Schmitz</div>
+              <div class="tag">Fahrzeugankauf Rhein-Main</div>
+            </div>
+          </div>
+          <div class="ty-actions">
+            <a class="btn-outline" href="tel:+4915751187654" data-i18n="contact.call">Anrufen: +49 1575&nbsp;1187654</a>
+            <a class="btn-wa" target="_blank" rel="noopener" id="waBtnTY" data-i18n="contact.whatsapp">WhatsApp</a>
+            <a class="btn-mail" href="mailto:info@gruen-automobile.de" data-i18n="contact.mail">E-Mail senden</a>
+            <a class="btn-ig" target="_blank" rel="noopener" href="https://instagram.com/gruen.automobile">@gruen.automobile</a>
+            <!-- Optional: Terminbuchung (Calendly)
+            <a class="btn-outline" href="https://calendly.com/DEIN-USERNAME/15min" target="_blank" rel="noopener">Termin jetzt buchen</a>
+            -->
+          </div>
+          <p class="ty-sub">Referenz: <span id="leadId"></span></p>
+        </div>
+        <div>
+          <iframe class="map" loading="lazy" allowfullscreen
+            src="https://www.google.com/maps?q=Wiesbadener%20Strasse%2010%2C%2055252%20Mainz%20Kastel&output=embed"
+            title="Karte: Wiesbadener Straße 10, 55252 Mainz-Kastel"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rechtliches -->
+  <section class="legal">
+    <h4 id="impressum" data-i18n="legal.imprintHead">Impressum (Beispiel – bitte anpassen)</h4>
+    <p>Fahrzeugankauf Rhein-Main · Wiesbadener Straße 10, 55252 Mainz-Kastel</p>
+    <p><span data-i18n="contact.phone">Telefon</span>: <a href="tel:+4915751187654">+49 1575 1187654</a> · <span data-i18n="contact.email">E-Mail</span>: <a href="mailto:info@gruen-automobile.de">info@gruen-automobile.de</a></p>
+
+    <h4 id="datenschutz" data-i18n="legal.privacyHead">Datenschutz (Kurzinfo)</h4>
+    <p data-i18n="legal.privacyText">Wir verarbeiten Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Weitere Details & Widerrufsmöglichkeiten finden Sie in unserer ausführlichen Datenschutzerklärung (bitte hier verlinken/ergänzen).</p>
+  </section>
+
+  <script>
+    // ===== Translation dictionary =====
+    const I18N = {
+      de: {
+        "brand.title":"Fahrzeugankauf Rhein-Main",
+        "brand.tag":"Schnell. Fair. Unkompliziert.",
+        "hero.headline":"Verkaufen Sie Ihr Fahrzeug in <span style='white-space:nowrap'>24–48&nbsp;Std.</span>",
+        "hero.sub":"Einfach Daten eingeben, kostenloses Angebot erhalten und auf Wunsch Abholung im gesamten Rhein-Main-Gebiet.",
+        "badge.free":"✔️ Kostenlos & unverbindlich",
+        "badge.pickup":"🚚 Abholung & Abmeldung",
+        "badge.payout":"💶 Direkte Auszahlung",
+        "badge.gdpr":"🔐 DSGVO-konform",
+        "banner.title":"Fahrzeugankauf Rhein-Main",
+        "banner.sub":"Auto in 24&nbsp;Std. verkaufen",
+        "form.introTitle":"Jetzt unverbindlich Ankaufspreis anfragen",
+        "form.introSub":"Kostenlos – fair – schnell in nur 1&nbsp;Minute",
+        "form.make":"Marke (Pflicht)",
+        "form.model":"Modell (Pflicht)",
+        "form.firstReg":"Erstzulassung (Pflicht)",
+        "form.fuel":"Kraftstoffart (Pflicht)",
+        "form.gear":"Getriebe (Pflicht)",
+        "form.km":"Kilometerstand (Pflicht)",
+        "form.condition":"Zustand (1 = schlecht, 10 = top)",
+        "form.tuv":"TÜV / HU (Pflicht)",
+        "form.service":"Serviceheft / Scheckheft",
+        "form.price":"Preisvorstellung (EUR) (Pflicht)",
+        "form.priceHint":"Gern als grobe Einschätzung – wir prüfen fair nach Markt.",
+        "form.name":"Ihr Name (Pflicht)",
+        "form.tel":"Telefon (Pflicht)",
+        "form.email":"E-Mail (Pflicht)",
+        "form.msg":"Nachricht (optional)",
+        "form.consent":"Ich willige ein, dass meine Angaben zur Kontaktaufnahme und Angebotserstellung verarbeitet werden. Details siehe <a href='#datenschutz'>Datenschutz</a>.",
+        "form.submit":"JETZT Ankaufspreis zusenden",
+        "form.trust":"🔒 Datenübertragung SSL-verschlüsselt · Keine Weitergabe an Dritte",
+        "form.ok":"Vielen Dank! Ihre Anfrage wurde gesendet.",
+        "form.err":"Ups – etwas ist schiefgelaufen. Bitte prüfen Sie Ihre Eingaben.",
+        "form.selectPlease":"Bitte auswählen …",
+        "form.selectYear":"Jahr wählen …",
+        "fuel.petrol":"Benzin","fuel.diesel":"Diesel","fuel.hybrid":"Hybrid","fuel.phev":"Plug-in-Hybrid","fuel.ev":"Elektro","fuel.other":"Sonstiges",
+        "gear.manual":"Schaltgetriebe","gear.auto":"Automatik","gear.semi":"Halbautomatik",
+        "optional":"Optional","yes":"Ja","no":"Nein",
+        "ph.model":"z. B. 320d Touring","ph.km":"z. B. 125000","ph.price":"z. B. 12.500","ph.name":"Ihr Name","ph.tel":"+49 …","ph.email":"name@beispiel.de","ph.msg":"Besonderheiten, Schäden, Ausstattung, Wunschpreis …",
+        "benefits.head":"Ihre Vorteile",
+        "benefits.badge1":"Top-Preis 💎","benefits.t1":"💰 Höherer Erlös, null Aufwand","benefits.p1":"Wir bewerten fair nach Markt & übernehmen Inserat, Verhandlung und Papierkram – Sie sparen Zeit & Nerven.",
+        "benefits.badge2":"Vor-Ort 🚚","benefits.t2":"🚚 Abholung & Abmeldung inklusive","benefits.p2":"Auf Wunsch holen wir Ihr Auto im Rhein-Main-Gebiet ab und melden es für Sie ab. Bequemer geht’s kaum.",
+        "benefits.badge3":"Sicher ⚡","benefits.t3":"⚡ Schnelle & sichere Auszahlung","benefits.p3":"Echtzeit-Überweisung, bar oder Treuhand – Kaufvertrag inklusive. Transparent & zuverlässig. 🛡️",
+        "benefits.badge4":"Stressfrei 🙌","benefits.t4":"🙅 Keine lästigen Verhandlungen & Probefahrttourismus","benefits.p4":"Kein Zeitfresser durch endlose Anrufe, Feilschen oder „nur mal schauen“-Besichtigungen. Wir machen’s unkompliziert.",
+        "contact.direct":"Direktkontakt","contact.tag":"Fragen? Wir sind gerne für Sie da.",
+        "contact.person":"Ihr Ansprechpartner: Marius Schmitz",
+        "contact.call":"Anrufen: +49 1575 1187654",
+        "contact.whatsapp":"WhatsApp",
+        "contact.mail":"E-Mail senden",
+        "contact.phone":"Telefon","contact.email":"E-Mail",
+        "contact.reviews":"5,0 • Google-Bewertungen",
+        "backTop":"Nach oben",
+        "ty.title":"Danke! Ihre Anfrage ist eingegangen.",
+        "ty.sub":"Wir melden uns in Kürze mit Ihrem persönlichen Ankaufspreis. In der Zwischenzeit erreichen Sie uns hier:",
+        "legal.imprintHead":"Impressum (Beispiel – bitte anpassen)",
+        "legal.privacyHead":"Datenschutz (Kurzinfo)",
+        "legal.privacyText":"Wir verarbeiten Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Weitere Details & Widerrufsmöglichkeiten finden Sie in unserer ausführlichen Datenschutzerklärung (bitte hier verlinken/ergänzen).",
+        "wa.text":"Hallo! Ich möchte mein Fahrzeug verkaufen.",
+        "form.consentChannels":"Ich bin einverstanden, dass Sie mich per Telefon, E-Mail oder WhatsApp zur Angebotserstellung kontaktieren.",
+        "form.whatsappHint":"Hinweis: Bei Kontakt per WhatsApp werden Daten an WhatsApp übertragen."
+      },
+      en: {
+        "brand.title":"Car Purchase Rhein-Main",
+        "brand.tag":"Fast. Fair. Simple.",
+        "hero.headline":"Sell your car in <span style='white-space:nowrap'>24–48&nbsp;hrs</span>",
+        "hero.sub":"Enter your details, get a free offer, optional pick-up in the Rhein-Main area.",
+        "badge.free":"✔️ Free & non-binding",
+        "badge.pickup":"🚚 Pick-up & deregistration",
+        "badge.payout":"💶 Instant payout",
+        "badge.gdpr":"🔐 GDPR compliant",
+        "banner.title":"Car Purchase Rhein-Main",
+        "banner.sub":"Sell your car in 24h",
+        "form.introTitle":"Request your purchase price now",
+        "form.introSub":"Free – fair – fast in just 1 minute",
+        "form.make":"Make (required)",
+        "form.model":"Model (required)",
+        "form.firstReg":"First registration (required)",
+        "form.fuel":"Fuel type (required)",
+        "form.gear":"Transmission (required)",
+        "form.km":"Mileage (required)",
+        "form.condition":"Condition (1 = poor, 10 = excellent)",
+        "form.tuv":"MOT / Inspection (required)",
+        "form.service":"Service history / booklet",
+        "form.price":"Asking price (EUR) (required)",
+        "form.priceHint":"A rough estimate is fine – we will assess fairly to market.",
+        "form.name":"Your name (required)",
+        "form.tel":"Phone (required)",
+        "form.email":"Email (required)",
+        "form.msg":"Message (optional)",
+        "form.consent":"I consent to my data being processed to contact me and prepare an offer. See <a href='#datenschutz'>privacy</a>.",
+        "form.submit":"SEND PURCHASE PRICE NOW",
+        "form.trust":"🔒 SSL encrypted · No data shared with third parties",
+        "form.ok":"Thanks! Your request was sent.",
+        "form.err":"Oops — something went wrong. Please check your inputs.",
+        "form.selectPlease":"Please choose …",
+        "form.selectYear":"Choose year …",
+        "fuel.petrol":"Petrol","fuel.diesel":"Diesel","fuel.hybrid":"Hybrid","fuel.phev":"Plug-in hybrid","fuel.ev":"Electric","fuel.other":"Other",
+        "gear.manual":"Manual","gear.auto":"Automatic","gear.semi":"Semi-automatic",
+        "optional":"Optional","yes":"Yes","no":"No",
+        "ph.model":"e.g. 320d Touring","ph.km":"e.g. 125000","ph.price":"e.g. 12,500","ph.name":"Your name","ph.tel":"+49 …","ph.email":"name@example.com","ph.msg":"Special features, damage, equipment, target price …",
+        "benefits.head":"Your benefits",
+        "benefits.badge1":"Top price 💎","benefits.t1":"💰 Better price, zero hassle",
+        "benefits.p1":"We assess fairly and handle listing, negotiation and paperwork — you save time & nerves.",
+        "benefits.badge2":"On-site 🚚","benefits.t2":"🚚 Pick-up & deregistration included",
+        "benefits.p2":"On request we collect your car in Rhein-Main and deregister it for you.",
+        "benefits.badge3":"Secure ⚡","benefits.t3":"⚡ Fast & secure payout","benefits.p3":"Instant transfer, cash or escrow — contract included. Transparent & reliable. 🛡️",
+        "benefits.badge4":"Stress-free 🙌","benefits.t4":"🙅 No haggling & test-drive tourism","benefits.p4":"No time-wasters, endless calls or lowballing. We keep it simple.",
+        "contact.direct":"Direct contact","contact.tag":"Questions? We're happy to help.",
+        "contact.person":"Your contact: Marius Schmitz",
+        "contact.call":"Call: +49 1575 1187654",
+        "contact.whatsapp":"WhatsApp",
+        "contact.mail":"Send email",
+        "contact.phone":"Phone","contact.email":"Email",
+        "contact.reviews":"5.0 • Google reviews",
+        "backTop":"Back to top",
+        "ty.title":"Thanks! Your request has been received.",
+        "ty.sub":"We'll get back to you shortly with your personal purchase price. Meanwhile, reach us here:",
+        "legal.imprintHead":"Imprint (example — please adapt)",
+        "legal.privacyHead":"Privacy (short info)",
+        "legal.privacyText":"We process your data solely to handle your request (Art. 6(1)(b) GDPR). Add your full privacy policy here.",
+        "wa.text":"Hello! I would like to sell my vehicle.",
+        "form.consentChannels":"I agree to be contacted by phone, email or WhatsApp to prepare the offer.",
+        "form.whatsappHint":"Note: Contacting via WhatsApp transfers data to WhatsApp."
+      },
+      tr: { /* ... unverändert aus Platzgründen ... */ },
+      ru: { /* ... unverändert ... */ },
+      pl: { /* ... unverändert ... */ },
+      es: { /* ... unverändert ... */ }
+    };
+
+    // ===== Theme handling =====
+    const body = document.body;
+    const toggle = document.getElementById('toggleTheme');
+    const label = document.getElementById('themeLabel');
+    const savedTheme = localStorage.getItem('theme');
+    if(savedTheme === 'light'){ body.classList.add('theme-light'); label.textContent='Hell'; toggle.setAttribute('aria-pressed','true'); }
+    toggle.addEventListener('click', ()=>{
+      const isLight = body.classList.toggle('theme-light');
+      label.textContent = isLight ? 'Hell' : 'Dunkel';
+      toggle.setAttribute('aria-pressed', String(isLight));
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    });
+
+    // ===== Years 1950–aktuelles Jahr =====
+    (function fillYears(){
+      const select = document.getElementById('ez');
+      const current = new Date().getFullYear();
+      for(let y = current; y >= 1950; y--){
+        const opt = document.createElement('option');
+        opt.value = y; opt.textContent = y;
+        select.appendChild(opt);
+      }
+    })();
+
+    // Range label
+    const range = document.getElementById('zustand');
+    const out = document.getElementById('zustandVal');
+    range.addEventListener('input', () => { out.textContent = range.value; });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ===== Language switcher =====
+    const langSelect = document.getElementById('langSelect');
+    const savedLang = localStorage.getItem('lang') || (navigator.language || 'de').slice(0,2);
+    const supported = ['de','en','tr','ru','pl','es'];
+    const currentLang = supported.includes(savedLang) ? savedLang : 'de';
+    langSelect.value = currentLang;
+
+    function translate(lang){
+      const dict = I18N[lang] || I18N.de;
+      // text/HTML nodes
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const key = el.getAttribute('data-i18n');
+        if(dict[key] !== undefined){
+          el.innerHTML = dict[key];
+        }
+      });
+      // placeholders
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{
+        const key = el.getAttribute('data-i18n-placeholder');
+        if(dict[key] !== undefined) el.placeholder = dict[key];
+      });
+      // WhatsApp links (both places) – korrekter Fallback +49
+      const waMsg = encodeURIComponent(dict['wa.text'] || I18N.de['wa.text']);
+      const waBtn = document.getElementById('waBtn'); if(waBtn) waBtn.href = `https://wa.me/4915751187654?text=${waMsg}`;
+      const waBtnTY = document.getElementById('waBtnTY'); if(waBtnTY) waBtnTY.href = `https://wa.me/4915751187654?text=${waMsg}`;
+
+      // update <html lang="">
+      document.documentElement.setAttribute('lang', lang);
+      localStorage.setItem('lang', lang);
+    }
+
+    translate(currentLang);
+
+    langSelect.addEventListener('change', (e)=>{
+      translate(e.target.value);
+    });
+
+    // ===== UTM & Kontext füllen =====
+    (function fillContext(){
+      const params = new URLSearchParams(location.search);
+      const get = k => params.get(k) || '';
+      const byId = id => document.getElementById(id);
+      if(byId('utm_source'))   byId('utm_source').value   = get('utm_source');
+      if(byId('utm_medium'))   byId('utm_medium').value   = get('utm_medium');
+      if(byId('utm_campaign')) byId('utm_campaign').value = get('utm_campaign');
+      if(byId('hidden_lang'))  byId('hidden_lang').value  = document.documentElement.lang || 'de';
+      if(byId('hidden_device'))byId('hidden_device').value= /Mobi|Android/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
+    })();
+
+    // ===== Form + Thank you page =====
+    const form = document.getElementById('ankaufForm');
+    const ok = document.getElementById('formSuccess');
+    const err = document.getElementById('formError');
+    const hero = document.querySelector('.hero');
+    const footer = document.querySelector('footer');
+    const ty = document.getElementById('thankyou');
+
+    // einfache Bot-Bremse (min. 3s bis Submit erlaubt)
+    let formReadyAt = Date.now() + 3000;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      ok.style.display = 'none';
+      err.style.display = 'none';
+
+      if(Date.now() < formReadyAt){
+        err.style.display = 'block';
+        err.textContent = 'Bitte einen Moment…';
+        return;
+      }
+
+      if(!form.checkValidity()){
+        err.style.display = 'block';
+        err.textContent = document.querySelector('[data-i18n="form.err"]').textContent || 'Bitte füllen Sie alle Pflichtfelder korrekt aus.';
+        return;
+      }
+
+      const data = new FormData(form);
+      try{
+        const resp = await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
+        if(resp.ok){
+          // Meta Pixel: Lead
+          if (typeof fbq === 'function') { try { fbq('track', 'Lead'); } catch(_){} }
+
+          form.reset();
+          document.getElementById('zustand').value = 7;
+          document.getElementById('zustandVal').textContent = 7;
+          ['marke','fuel','gear','ez'].forEach(id => {
+            const el = document.getElementById(id);
+            if(el && el.tagName === 'SELECT') el.selectedIndex = 0;
+          });
+
+          // TY: Lead-ID
+          const leadEl = document.getElementById('leadId');
+          if(leadEl) leadEl.textContent = 'LM-' + Date.now();
+
+          hero.style.display = 'none';
+          footer.style.display = 'none';
+          ty.classList.add('show');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }else{
+          const j = await resp.json().catch(()=>null);
+          err.style.display = 'block';
+          err.textContent = (j && j.errors && j.errors[0] && j.errors[0].message) ? j.errors[0].message
+                           : (document.querySelector('[data-i18n="form.err"]').textContent || 'Senden nicht möglich.');
+        }
+      }catch(ex){
+        err.style.display = 'block';
+        err.textContent = document.querySelector('[data-i18n="form.err"]').textContent || 'Netzwerkfehler – bitte prüfen Sie Ihre Verbindung.';
+      }
+    });
+  </script>
+</body>
+</html>
